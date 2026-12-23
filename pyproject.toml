@@ -1,0 +1,17 @@
+[project]
+name = "autonomous-customer-support-platform"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "muzmmil_pathan", email = "muzmmil_pathan@apple.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+autonomous-customer-support-platform = "autonomous_customer_support_platform:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
